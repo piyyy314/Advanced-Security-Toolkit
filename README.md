@@ -4,6 +4,14 @@ An interactive, full-stack cybersecurity operations, binary forensics, and space
 
 ---
 
+## Clone the repository
+
+```bash
+git clone https://github.com/piyyy314/Advanced-Security-Toolkit.git
+cd Advanced-Security-Toolkit
+npm ci
+```
+
 ## Key Capabilities & Modules
 
 ### 1. Operational Dashboard & Real-Time Visualization
