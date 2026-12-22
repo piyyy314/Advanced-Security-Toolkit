@@ -1,6 +1,19 @@
-# Aegis Unified Security Suite (`v2.5.0-Enterprise`)
+<div align="center">
 
-An interactive, full-stack cybersecurity operations, binary forensics, and space/ground-station telemetry console built with **React 19**, **Vite 6**, **Tailwind CSS v4**, **Express 4**, **Socket.IO**, **Recharts**, **jsPDF**, and **Google Gemini (`gemini-4-hydrogen`)**.
+# ⛨ AEGIS // UNIFIED SECURITY TOOLKIT
+
+**DEFENSIVE TELEMETRY · BINARY FORENSICS · SPACE/GROUND LAB**
+
+[![CI](https://github.com/piyyy314/Advanced-Security-Toolkit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/piyyy314/Advanced-Security-Toolkit/actions/workflows/ci.yml)
+[![React 19](https://img.shields.io/badge/React-19-61dafb.svg?style=for-the-badge&logo=react)](https://react.dev/)
+[![Vite 6](https://img.shields.io/badge/Vite-6-646cff.svg?style=for-the-badge&logo=vite)](https://vite.dev/)
+[![TypeScript 5.8](https://img.shields.io/badge/TypeScript-5.8-3178c6.svg?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
+
+*A full-stack security-lab prototype combining an operator interface, forensic utilities, telemetry visualizations, and experimental integrations.*
+
+**Scope:** dashboard telemetry, RF/space-ground scenarios, and AI-assisted workflows must be treated as demonstrations until independently validated against production data, deployed services, and hardware. This repository currently has no root license file.
+
+</div>
 
 ---
 
